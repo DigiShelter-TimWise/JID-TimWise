@@ -1,131 +1,304 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pasar Baru — Cerita yang Terus Hidup</title>
+    <title>Passer Baroe Digital | Jakarta Innovation Week</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
     <style>
-        :root {
-            --bg-color: #fcf8f2;
-            --primary-red: #8b1e1e;
-            --accent-gold: #c5a059;
-            --text-dark: #2c221e;
-            --card-bg: #fff9f0;
-            --border-color: #e6d5c3;
-        }
-
-        body {
-            font-family: "Georgia", serif;
-            background-color: var(--bg-color);
-            color: var(--text-dark);
-            margin: 0;
-            padding: 0;
-            line-height: 1.8;
-        }
-
-        header {
-            background-color: var(--primary-red);
-            color: #fff;
-            text-align: center;
-            padding: 3rem 1rem;
-            border-bottom: 5px solid var(--accent-gold);
-        }
-
-        header h1 {
-            font-size: 2.8rem;
-            margin: 0;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        header p {
-            font-style: italic;
-            font-size: 1.2rem;
-            color: var(--accent-gold);
-            margin-top: 0.5rem;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 3rem auto;
-            padding: 0 1.5rem;
-        }
-
-        article {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            padding: 2.5rem;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            border-radius: 4px;
-        }
-
-        h2 {
-            color: var(--primary-red);
-            border-bottom: 2px solid var(--accent-gold);
-            padding-bottom: 0.5rem;
-            margin-top: 0;
-        }
-
-        p {
-            margin-bottom: 1.5rem;
-            text-align: justify;
-        }
-
-        .quote {
-            border-left: 4px solid var(--accent-gold);
-            padding-left: 1rem;
-            margin: 2rem 0;
-            font-style: italic;
-            color: #5a4a42;
-            background-color: rgba(197, 160, 89, 0.1);
-            padding: 1rem 1rem 1rem 1.5rem;
-        }
-
-        footer {
-            text-align: center;
-            padding: 2rem;
-            background-color: #2c221e;
-            color: var(--accent-gold);
-            font-size: 0.9rem;
-            margin-top: 4rem;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 2rem;
-            }
-            article {
-                padding: 1.5rem;
-            }
-        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-serif-heritage { font-family: 'Playfair Display', serif; }
     </style>
 </head>
-<body>
+<body class="bg-stone-50 text-stone-800 antialiased">
 
-    <header>
-        <h1>Pasar Baru</h1>
-        <p>Cerita yang Terus Hidup di Jantung Batavia</p>
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-stone-200">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="bg-amber-600 text-white font-bold px-2.5 py-1 rounded-lg text-sm">JID 2026</span>
+                <span class="font-extrabold text-xl tracking-tight text-stone-900">Passer<span class="text-amber-600">Baroe</span></span>
+            </div>
+            <div class="hidden md:flex space-x-6 text-sm font-semibold text-stone-600">
+                <a href="#tentang" class="hover:text-amber-600 transition">Sejarah & Visi</a>
+                <a href="#direktori" class="hover:text-amber-600 transition">Direktori UMKM</a>
+                <a href="#rute" class="hover:text-amber-600 transition">Jelajah Mandiri</a>
+            </div>
+            <a href="#direktori" class="bg-stone-900 hover:bg-amber-600 text-white text-xs font-bold px-4 py-2.5 rounded-full transition">
+                Mulai Eksplorasi
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-28 pb-16 md:pt-36 md:pb-24 px-4 bg-gradient-to-b from-amber-50/70 to-stone-50">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full mb-4 tracking-wide uppercase">
+                Inovasi Digital Kawasan Bersejarah Jakarta
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-stone-900 leading-tight mb-6">
+                Menghubungkan Warisan <span class="font-serif-heritage italic text-amber-600">Passer Baroe</span> dengan Masa Depan
+            </h1>
+            <p class="text-stone-600 text-base md:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
+                Platform digital interaktif untuk mengangkat UMKM legendaris, mempermudah navigasi wisata sejarah, dan menghidupkan kembali ikon belanja tertua di Jakarta sejak 1820.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-3">
+                <a href="#direktori" class="bg-amber-600 hover:bg-amber-700 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-amber-600/20 transition">
+                    Jelajahi Direktori UMKM
+                </a>
+                <a href="#rute" class="bg-white hover:bg-stone-100 text-stone-800 border border-stone-300 font-bold px-6 py-3.5 rounded-xl transition">
+                    Lihat Rute Jalan Kaki
+                </a>
+            </div>
+        </div>
     </header>
 
-    <div class="container">
-        <article>
-            <h2>Menyusuri Lorong Waktu</h2>
-            <p>Berdiri sejak tahun 1820, Pasar Baru bukan hanya sekadar pusat perbelanjaan tertua di Jakarta, melainkan sebuah saksi bisu perjalanan zaman. Dari era kolonial Belanda hingga dinamika metropolitan modern hari ini, kawasan ini menyimpan memori kolektif jutaan orang.</p>
-            
-            <div class="quote">
-                "Setiap sudut lorong Pasar Baru menyimpan aroma masa lalu—mulai dari harumnya kain tekstil berkualitas hingga resep legendaris hidangan lintas generasi."
+    <!-- Statistik / Highlight Inovasi -->
+    <section id="tentang" class="py-12 px-4">
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+                <div class="text-amber-600 font-extrabold text-3xl mb-1">1820</div>
+                <div class="font-bold text-stone-900 mb-2">Sejarah Panjang</div>
+                <p class="text-sm text-stone-600">Salah satu pusat perbelanjaan tertua di Jakarta yang tetap bertahan melintasi berbagai era.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+                <div class="text-amber-600 font-extrabold text-3xl mb-1">100+ UMKM</div>
+                <div class="font-bold text-stone-900 mb-2">Digitalisasi Toko Lokal</div>
+                <p class="text-sm text-stone-600">Membantu penjahit jas, toko kain, optik, dan kuliner legendaris mudah ditemukan generasi muda.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+                <div class="text-amber-600 font-extrabold text-3xl mb-1">Smart Tour</div>
+                <div class="font-bold text-stone-900 mb-2">Panduan Wisata Mandiri</div>
+                <p class="text-sm text-stone-600">Rekomendasi rute jalan kaki terkurasi agar pengunjung tidak tersesat di lorong Pasar Baru.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitur Utama: Direktori UMKM & Spot Legendaris (Interaktif untuk Video Demo) -->
+    <section id="direktori" class="py-16 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-extrabold text-stone-900 mb-3">Direktori UMKM & Ikon Legendaris</h2>
+            <p class="text-stone-600 max-w-xl mx-auto text-sm md:text-base">
+                Pilih kategori di bawah ini untuk menemukan permata tersembunyi di kawasan Pasar Baru.
+            </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap justify-center gap-2 mb-10">
+            <button onclick="filterItems('semua')" class="filter-btn active bg-stone-900 text-white px-5 py-2 rounded-full text-sm font-semibold transition">
+                Semua Spot
+            </button>
+            <button onclick="filterItems('kuliner')" class="filter-btn bg-white text-stone-700 border border-stone-300 hover:bg-stone-100 px-5 py-2 rounded-full text-sm font-semibold transition">
+                🍜 Kuliner Legendaris
+            </button>
+            <button onclick="filterItems('fashion')" class="filter-btn bg-white text-stone-700 border border-stone-300 hover:bg-stone-100 px-5 py-2 rounded-full text-sm font-semibold transition">
+                🧵 Tekstil & Jas Custom
+            </button>
+            <button onclick="filterItems('heritage')" class="filter-btn bg-white text-stone-700 border border-stone-300 hover:bg-stone-100 px-5 py-2 rounded-full text-sm font-semibold transition">
+                🏛️ Bangunan Heritage
+            </button>
+        </div>
+
+        <!-- Grid Cards -->
+        <div id="directory-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Kartu akan di-render otomatis oleh JavaScript di bawah -->
+        </div>
+    </section>
+
+    <!-- Fitur Kedua: Self-Guided Walking Tour (Rute Jelajah Mandiri) -->
+    <section id="rute" class="py-16 px-4 bg-stone-900 text-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-10">
+                <span class="text-amber-400 font-bold text-xs uppercase tracking-wider">Inovasi Wisata</span>
+                <h2 class="text-3xl font-extrabold mt-1">Rute Jelajah Mandiri (60 Menit)</h2>
+                <p class="text-stone-400 text-sm mt-2">Panduan langkah demi langkah menjelajahi Pasar Baru tanpa perlu pemandu fisik.</p>
             </div>
 
-            <h2>Warisan Budaya & Kuliner</h2>
-            <p>Hingga kini, toko-toko tua berarsitektur Tionghoa dan Eropa masih berdiri kokoh, berdampingan dengan pedagang modern. Toko optik klasik, penjahit jas legendaris, hingga kedai bakmi otentik tetap menjadi daya tarik utama bagi mereka yang merindukan suasana tempo dulu.</p>
-            
-            <p>Pasar Baru membuktikan bahwa modernitas tidak harus menghapus sejarah. Ia tetap hidup, bernapas, dan menjadi rumah bagi cerita-cerita yang tak lekang oleh waktu.</p>
-        </article>
-    </div>
+            <div class="space-y-4">
+                <div class="bg-stone-800/80 border border-stone-700 p-5 rounded-2xl flex items-start gap-4">
+                    <div class="bg-amber-600 text-white font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0">1</div>
+                    <div>
+                        <h3 class="font-bold text-lg">Gerbang Selatan Pasar Baru (Titik Mulai)</h3>
+                        <p class="text-stone-400 text-sm mt-1">Spot foto ikonik dengan arsitektur khas gerbang pecinan-kolonial. Cocok untuk membuka konten vlog atau foto.</p>
+                    </div>
+                </div>
+                <div class="bg-stone-800/80 border border-stone-700 p-5 rounded-2xl flex items-start gap-4">
+                    <div class="bg-amber-600 text-white font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0">2</div>
+                    <div>
+                        <h3 class="font-bold text-lg">Lorong Tekstil & Penjahit Jas (Menit ke-15)</h3>
+                        <p class="text-stone-400 text-sm mt-1">Melihat langsung deretan toko kain tua dan jasa jahit jas kilat berkualitas tinggi yang terkenal sejak puluhan tahun lalu.</p>
+                    </div>
+                </div>
+                <div class="bg-stone-800/80 border border-stone-700 p-5 rounded-2xl flex items-start gap-4">
+                    <div class="bg-amber-600 text-white font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0">3</div>
+                    <div>
+                        <h3 class="font-bold text-lg">Gang Kelinci & Kuliner Klasik (Menit ke-35)</h3>
+                        <p class="text-stone-400 text-sm mt-1">Istirahat sejenak mencicipi bakmi legendaris, cakwe, dan es krim klasik di lorong kuliner paling populer.</p>
+                    </div>
+                </div>
+                <div class="bg-stone-800/80 border border-stone-700 p-5 rounded-2xl flex items-start gap-4">
+                    <div class="bg-amber-600 text-white font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0">4</div>
+                    <div>
+                        <h3 class="font-bold text-lg">Gedung Kesenian Jakarta (Titik Akhir)</h3>
+                        <p class="text-stone-400 text-sm mt-1">Menutup perjalanan di gedung pertunjukan bergaya neo-renaisans peninggalan tahun 1821.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <footer>
-        <p>© 2026 Pasar Baru Heritage. Dibuat dengan nuansa klasik.</p>
+    <!-- Footer -->
+    <footer class="bg-stone-950 text-stone-400 py-10 px-4 text-center text-sm border-t border-stone-800">
+        <p class="font-bold text-white mb-1">PasserBaroe Digital Initiative</p>
+        <p>Dibuat untuk Kompetisi Video Ulasan & Inovasi — <span class="text-amber-500 font-semibold">Jakarta Innovation Week (JID)</span></p>
     </footer>
 
+    <!-- Modal Detail Spot (Muncul saat kartu diklik) -->
+    <div id="detailModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl">
+            <div class="flex justify-between items-start mb-3">
+                <span id="modalCategory" class="text-xs font-bold uppercase px-2.5 py-1 rounded-md bg-amber-100 text-amber-800">Kategori</span>
+                <button onclick="closeModal()" class="text-stone-400 hover:text-stone-800 font-bold text-xl">×</button>
+            </div>
+            <h3 id="modalTitle" class="text-2xl font-extrabold text-stone-900 mb-2">Nama Tempat</h3>
+            <p id="modalDesc" class="text-stone-600 text-sm leading-relaxed mb-4">Deskripsi lengkap tempat.</p>
+            <div class="bg-stone-100 p-3 rounded-xl text-xs text-stone-700 space-y-1 mb-5">
+                <div><strong>📍 Lokasi:</strong> <span id="modalLoc">-</span></div>
+                <div><strong>🕒 Jam Buka:</strong> <span id="modalHours">-</span></div>
+            </div>
+            <button onclick="closeModal()" class="w-full bg-stone-900 hover:bg-amber-600 text-white font-bold py-2.5 rounded-xl transition">
+                Tutup Detail
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript untuk Interaktivitas -->
+    <script>
+        const spots = [
+            {
+                title: "Bakmi Gang Kelinci",
+                category: "kuliner",
+                badge: "Kuliner Legendaris",
+                year: "Sejak 1957",
+                shortDesc: "Ikon kuliner mie ayam legendaris yang tersembunyi di gang ikonik Pasar Baru.",
+                fullDesc: "Berawal dari gerobak sederhana di tahun 1957, Bakmi Gang Kelinci menjadi destinasi wajib wisatawan kuliner di Pasar Baru dengan resep mie buatan sendiri yang otentik.",
+                location: "Jl. Kelinci Raya No. 1-3, Pasar Baru",
+                hours: "07.00 - 21.00 WIB"
+            },
+            {
+                title: "Sentra Penjahit Jas & Tekstil",
+                category: "fashion",
+                badge: "Tekstil & Fashion",
+                year: "Warisan Pengrajin",
+                shortDesc: "Pusat kain berkualitas tinggi dan penjahit jas custom berstandar internasional.",
+                fullDesc: "Pasar Baru terkenal sebagai tempat terbaik mencari bahan kain premium dan jasa pembuatan jas custom dengan ketelitian tinggi yang diwariskan lintas generasi.",
+                location: "Jl. Pasar Baru Utama & Metro Atom",
+                hours: "09.30 - 18.00 WIB"
+            },
+            {
+                title: "Gedung Kesenian Jakarta",
+                category: "heritage",
+                badge: "Bangunan Heritage",
+                year: "Sejak 1821",
+                shortDesc: "Gedung pertunjukan seni berarsitektur Eropa klasik yang menjadi saksi sejarah budaya Jakarta.",
+                fullDesc: "Dulunya dikenal sebagai Schouwburg Weltevreden, gedung ini merupakan pusat seni pertunjukan tertua di Jakarta yang masih aktif menggelar teater dan konser musik.",
+                location: "Jl. Gedung Kesenian No. 1, Pasar Baru",
+                hours: "Sesuai Jadwal Pertunjukan"
+            },
+            {
+                title: "Cakwe Ko Atek",
+                category: "kuliner",
+                badge: "Kuliner Legendaris",
+                year: "Sejak 1971",
+                shortDesc: "Cakwe dan kue bantal legendaris dengan saus sambal khas yang selalu antre.",
+                fullDesc: "Terletak di gang kecil Pasar Baru, Cakwe Ko Atek mempertahankan cara pembuatan tradisional yang menghasilkan tekstur renyah di luar dan lembut di dalam.",
+                location: "Gang Belakang Pasar Baru",
+                hours: "10.00 - 16.00 WIB"
+            },
+            {
+                title: "Toko Optik Klasik Pasar Baru",
+                category: "fashion",
+                badge: "Tekstil & Fashion",
+                year: "Era 1950-an",
+                shortDesc: "Deretan optik tertua yang masih mempertahankan nuansa vintage dan pelayanan ahli.",
+                fullDesc: "Selain tekstil, Pasar Baru merupakan pusat optik tertua di Indonesia yang menyediakan berbagai bingkai kacamata klasik maupun modern.",
+                location: "Jl. Pasar Baru Selatan",
+                hours: "09.00 - 19.00 WIB"
+            },
+            {
+                title: "Jembatan Pasar Baru & Kali Ciliwung",
+                category: "heritage",
+                badge: "Bangunan Heritage",
+                year: "Era Kolonial",
+                shortDesc: "Titik temu jalur air dan pusat perdagangan masa lalu di jantung kota Jakarta.",
+                fullDesc: "Jembatan penghubung utama menuju kawasan pedestrian Pasar Baru yang menjadi saksi aktivitas perdagangan sejak abad ke-19.",
+                location: "Pintu Masuk Utama Pasar Baru",
+                hours: "24 Jam (Area Publik)"
+            }
+        ];
+
+        const grid = document.getElementById('directory-grid');
+
+        function renderCards(filter = 'semua') {
+            grid.innerHTML = '';
+            const filtered = filter === 'semua' ? spots : spots.filter(s => s.category === filter);
+            
+            filtered.forEach((spot, index) => {
+                const card = `
+                    <div class="bg-white border border-stone-200 rounded-2xl p-6 hover:shadow-lg transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span class="text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-1 rounded-md">${spot.badge}</span>
+                                <span class="text-xs text-stone-400 font-semibold">${spot.year}</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-stone-900 mb-2">${spot.title}</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed mb-5">${spot.shortDesc}</p>
+                        </div>
+                        <button onclick="openModal('${spot.title}')" class="w-full text-left text-sm font-bold text-amber-600 hover:text-amber-700 flex items-center justify-between pt-3 border-t border-stone-100">
+                            <span>Lihat Detail & Lokasi</span>
+                            <span>→</span>
+                        </button>
+                    </div>
+                `;
+                grid.innerHTML += card;
+            });
+        }
+
+        function filterItems(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-stone-900', 'text-white');
+                btn.classList.add('bg-white', 'text-stone-700');
+            });
+            event.target.classList.remove('bg-white', 'text-stone-700');
+            event.target.classList.add('bg-stone-900', 'text-white');
+            renderCards(category);
+        }
+
+        function openModal(title) {
+            const spot = spots.find(s => s.title === title);
+            if (!spot) return;
+            document.getElementById('modalCategory').innerText = spot.badge;
+            document.getElementById('modalTitle').innerText = spot.title;
+            document.getElementById('modalDesc').innerText = spot.fullDesc;
+            document.getElementById('modalLoc').innerText = spot.location;
+            document.getElementById('modalHours').innerText = spot.hours;
+            
+            const modal = document.getElementById('detailModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('detailModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Render awal saat halaman dibuka
+        renderCards();
+    </script>
 </body>
 </html>
