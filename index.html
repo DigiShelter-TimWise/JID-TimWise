@@ -1,19 +1,131 @@
-<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pasar Baru — Cerita yang Terus Hidup</title>
-<style>
-:root{--red:#702f27;--rust:#a64d37;--cream:#f3ead8;--paper:#fffaf0;--gold:#c69b4b;--ink:#302a24;--olive:#62634a;--line:#d7c9b1}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.7 Arial,sans-serif}
-a{color:inherit}.top{background:var(--red);color:var(--cream);padding:8px 5vw;font-size:10px;letter-spacing:.15em;display:flex;justify-content:space-between}
-nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line);padding:14px 5vw;display:flex;justify-content:space-between;align-items:center}
-.logo{font: bold 24px Georgia,serif;color:var(--red);text-decoration:none}.logo span{color:var(--gold)}
-.links{display:flex;gap:20px}.links a{text-decoration:none;font-size:11px;font-weight:bold;letter-spacing:.05em}.links a:hover{color:var(--rust)}
-.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--red);color:var(--cream);min-height:520px}.heroText{padding:8vw;display:flex;flex-direction:column;justify-content:center}.eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:bold}
-h1{font:normal clamp(48px,7vw,88px)/.95 Georgia,serif;margin:20px 0}.hero p{max-width:500px;color:#f0dfca}.heroImg{background:url('data:image/jpeg;base64,...');background-size:cover}
-</style>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasar Baru — Cerita yang Terus Hidup</title>
+    <style>
+        :root {
+            --bg-color: #fcf8f2;
+            --primary-red: #8b1e1e;
+            --accent-gold: #c5a059;
+            --text-dark: #2c221e;
+            --card-bg: #fff9f0;
+            --border-color: #e6d5c3;
+        }
+
+        body {
+            font-family: "Georgia", serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+        }
+
+        header {
+            background-color: var(--primary-red);
+            color: #fff;
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 5px solid var(--accent-gold);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin: 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--accent-gold);
+            margin-top: 0.5rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        article {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 2.5rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-radius: 4px;
+        }
+
+        h2 {
+            color: var(--primary-red);
+            border-bottom: 2px solid var(--accent-gold);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        .quote {
+            border-left: 4px solid var(--accent-gold);
+            padding-left: 1rem;
+            margin: 2rem 0;
+            font-style: italic;
+            color: #5a4a42;
+            background-color: rgba(197, 160, 89, 0.1);
+            padding: 1rem 1rem 1rem 1.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #2c221e;
+            color: var(--accent-gold);
+            font-size: 0.9rem;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            article {
+                padding: 1.5rem;
+            }
+        }
+    </style>
 </head>
 <body>
-<!-- Content omitted for brevity -->
+
+    <header>
+        <h1>Pasar Baru</h1>
+        <p>Cerita yang Terus Hidup di Jantung Batavia</p>
+    </header>
+
+    <div class="container">
+        <article>
+            <h2>Menyusuri Lorong Waktu</h2>
+            <p>Berdiri sejak tahun 1820, Pasar Baru bukan hanya sekadar pusat perbelanjaan tertua di Jakarta, melainkan sebuah saksi bisu perjalanan zaman. Dari era kolonial Belanda hingga dinamika metropolitan modern hari ini, kawasan ini menyimpan memori kolektif jutaan orang.</p>
+            
+            <div class="quote">
+                "Setiap sudut lorong Pasar Baru menyimpan aroma masa lalu—mulai dari harumnya kain tekstil berkualitas hingga resep legendaris hidangan lintas generasi."
+            </div>
+
+            <h2>Warisan Budaya & Kuliner</h2>
+            <p>Hingga kini, toko-toko tua berarsitektur Tionghoa dan Eropa masih berdiri kokoh, berdampingan dengan pedagang modern. Toko optik klasik, penjahit jas legendaris, hingga kedai bakmi otentik tetap menjadi daya tarik utama bagi mereka yang merindukan suasana tempo dulu.</p>
+            
+            <p>Pasar Baru membuktikan bahwa modernitas tidak harus menghapus sejarah. Ia tetap hidup, bernapas, dan menjadi rumah bagi cerita-cerita yang tak lekang oleh waktu.</p>
+        </article>
+    </div>
+
+    <footer>
+        <p>© 2026 Pasar Baru Heritage. Dibuat dengan nuansa klasik.</p>
+    </footer>
+
 </body>
 </html>
-```[cite: 1]
